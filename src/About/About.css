@@ -1,0 +1,90 @@
+.about-us{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    gap: 50px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+.about-banner-1{
+    display: flex; 
+}
+
+.about-banner-1 img{
+    display: flex;
+    width: 20%;
+    height: 100%;
+    object-fit: cover;
+    animation:bounce 3s ease infinite;
+}
+
+.banner-1-text{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    height: 400px;
+    margin: 0 auto;
+}
+
+.banner-1-text img{
+    width: 30%;
+    animation:bounce 4s ease infinite;
+}
+
+.about-text-0{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 40px;
+    color: white;
+    width: 60%;
+    line-height: 30px;
+}
+
+.about-text-0 h1{
+    margin: 0;
+}
+
+.about-text{
+    display: flex;
+    justify-content:flex-end;
+    flex-direction: column;
+    align-items: center;
+    text-align: end;
+    padding: 0 50px;
+    line-height: 25px;
+    color: white;
+}
+.about-text h1{
+    margin: 0;
+}
+
+#contact-me{
+    height: 40px;
+    width: 150px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background-color: black;
+    box-shadow: 0 0 4px white;
+    color: white;
+    font-size: 15px;
+    transition: 0.2s ease-in;
+}
+
+#contact-me:hover{
+    background-color: white;
+    color: black;
+    box-shadow: none;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}

@@ -1,0 +1,290 @@
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 70vh;
+    width: 80%;
+    gap: 20px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    font-family: sans-serif;
+    border-radius: 20px;
+}
+
+.hero h1{
+    color: white;
+    font-size: 80px;
+    margin: 0;
+}
+
+.hero p{
+    margin: 0;
+    color: white;
+    font-size: 30px;
+}
+
+#text{
+    font-size: 10px;
+}
+
+.hero input{
+    width: 50%;
+    height: 40px;
+    padding:0 20px;
+    font-size: 15px; 
+    border: none;
+    border-radius: 6px;
+    outline: none;
+}
+
+.text{
+    position: relative;
+}
+
+.text::before{
+    content: '';
+    position: absolute;
+    height: 1px;
+    top: 50%;
+    width: 40%;
+    left: 5%;
+    background-color: white;
+}
+
+.text::after{
+    content: '';
+    position: absolute;
+    height: 1px;
+    top: 50%;
+    width: 40%;
+    right: 5%;
+    background-color: white;
+}
+
+.text h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    color: white;
+    margin: 0;
+}
+
+.banner-1{
+    display: flex;
+    width: 80%;
+    align-items: center;
+    height: 150px;
+    margin: 0 auto;
+    justify-content: space-around;
+}
+
+.banner-1 img{
+    width: 20%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 250px;
+    width: 80%;
+    margin: 0 auto;
+    font-family: sans-serif;
+    color: white;
+    border-radius: 5px;
+    background-color: rgba(63, 63, 63, 0.436);
+}
+
+.banner-2 h1{
+    margin: 0;
+}
+
+.banner-2 p{
+    margin: 0;
+}
+
+.banner-2 button{
+    width: 40%;
+    height: 40px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.2s ease;
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.4);
+}
+
+.banner-2 button:hover{
+    background-color: black;
+    color: white;
+}
+
+.new-arrival{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.nike{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    height: 280px;
+    padding: 0 40px;
+    border-radius: 10px;
+    font-family: sans-serif;
+    transition: 0.2s ease-in;
+}
+
+.nike:hover{
+    background-color: rgba(63, 63, 63, 0.436);
+}
+
+.nike img{
+    width: 20%;
+    animation: bounce 3s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.nike-text{
+    line-height: 25px;
+    color: white;
+}
+
+.adidas {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 50px;
+    height: 280px;
+    padding: 0 40px;
+    border-radius: 10px;
+    font-family: sans-serif;
+    transition: 0.2s ease-in;
+}
+
+.adidas img {
+    display: flex;
+    width: 20%;
+    animation: adidas 3s ease-in-out infinite;
+}
+
+@keyframes adidas {
+  0%, 100% {
+    transform:rotate(-45deg) scaleX(-1) translateY(0);
+  }
+  50% {
+    transform:rotate(-45deg) scaleX(-1) translateY(-20px);
+  }
+}
+
+.adidas:hover {
+    background-color: rgba(63, 63, 63, 0.436);
+}
+
+.adidas-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex: 1;
+    color: white;
+}
+
+.adidas-text h2 {
+    width: 100%;
+    text-align: end;
+    margin: 0;
+}
+
+.adidas-text p{
+    text-align: end;
+}
+
+.puma{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    height: 280px;
+    padding: 0 40px;
+    border-radius: 10px;
+    font-family: sans-serif;
+    transition: 0.2s ease-in;
+}
+
+.puma-text{
+    line-height: 25px;
+    color: white;
+}
+
+.puma img{
+    width: 20%;
+    animation: puma 3s ease-in-out infinite;
+}
+
+@keyframes puma {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.puma:hover{
+    background-color: rgba(63, 63, 63, 0.436);
+}
+
+.new-balance{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    height: 280px;
+    padding: 0 40px;
+    border-radius: 10px;
+    font-family: sans-serif;
+    transition: 0.2s ease-in;
+}
+
+.new-balance-text{
+    display: flex;
+    justify-content: end;
+    text-align: end;
+    flex-direction: column;
+    line-height: 25px;
+    color: white;
+}
+
+.new-balance img{
+    width: 20%;
+    animation: nb 3s ease-in-out infinite;
+}
+
+@keyframes nb {
+    0%, 100% {
+        transform: scaleX(-1) translateY(0);
+    }
+    50% {
+        transform:scaleX(-1) translateY(-20px);
+    }
+}
+
+.new-balance:hover{
+    background-color: rgba(63, 63, 63, 0.436);
+}
+
